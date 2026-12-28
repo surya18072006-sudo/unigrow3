@@ -1,0 +1,6 @@
+{
+  "name": "Garden Design by Unigrow",
+  "description": "Landscaping architecture, garden supply catalog, and global agricultural exports by Garden Design (a Unigrow enterprise).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
